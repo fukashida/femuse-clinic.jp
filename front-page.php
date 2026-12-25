@@ -328,13 +328,13 @@
                                         
                                         <div class="calendar-carousel__slide">
                                             <img
-                                            src="<?php echo esc_url(get_template_directory_uri()); ?>/img/top/calendar/202611.png"
+                                            src="<?php echo esc_url(get_template_directory_uri()); ?>/img/top/calendar/202612.png"
                                             alt="2026年11月の診療カレンダー"
                                             >
                                         </div>
                                         <div class="calendar-carousel__slide">
                                             <img
-                                                src="<?php echo esc_url(get_template_directory_uri()); ?>/img/top/calendar/202612.png"
+                                                src="<?php echo esc_url(get_template_directory_uri()); ?>/img/top/calendar/202701.png"
                                                 alt="2026年12月の診療カレンダー"
                                             >
                                         </div>
