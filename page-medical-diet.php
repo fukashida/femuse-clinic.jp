@@ -13,7 +13,7 @@
             慣れたらオンライン診療に切替えOK。</p>
             <div class="flex">
                 <div class="circle">
-                    <p>月額<br>10,500円〜</p>
+                    <p>月額<br>12,006円〜</p>
                 </div>
                 <div class="circle">
                     <p>オンライン<br>診療OK</p>
@@ -121,7 +121,7 @@
                             </div>
                             <div class="info-row">
                                 <div class="info-label accent-green"><span>価格</span></div>
-                                <div class="info-value"><div>10,500円〜/月</div><div>（6ヶ月セット・税込）</div></div>
+                                <div class="info-value"><div>12,006円〜/月</div><div>（6ヶ月セット・税込）</div></div>
                             </div>
                             <div class="info-row">
                                 <div class="info-label accent-green"><span>おすすめ</span></div>
@@ -165,13 +165,13 @@
                                     </thead>
                                     <tbody>
                                         <tr class="row-highlight">
-                                            <td>2.5mg</td><td>¥12,600</td><td>¥11,900</td><td>¥11,200</td><td>¥10,500</td>
+                                            <td>2.5mg</td><td>¥13,800</td><td>¥13,110</td><td>¥12,696</td><td>¥12,006</td>
                                         </tr>
                                         <tr class="row-normal">
-                                            <td>5.0mg</td><td>¥21,000</td><td>¥20,300</td><td>¥19,600</td><td>¥18,900</td>
+                                            <td>5.0mg</td><td>¥25,800</td><td>¥24,510</td><td>¥23,736</td><td>¥22,446</td>
                                         </tr>
                                         <tr class="row-normal">
-                                            <td>7.5mg</td><td>¥29,400</td><td>¥28,700</td><td>¥28,000</td><td>¥27,300</td>
+                                            <td>7.5mg</td><td>¥35,800</td><td>¥34,010</td><td>¥32,936</td><td>¥31,146</td>
                                         </tr>
                                     </tbody>
                                 </table>
@@ -333,7 +333,7 @@
                             <p class="card-desc">食欲抑制+代謝促進の二重作用。<br>初回は来院で注射の打ち方を練習。</p>
                         </div>
                         <div class="price-box">
-                            <p class="price-text">6ヶ月セット 月10,500円〜</p>
+                            <p class="price-text">6ヶ月セット 月12,006円〜</p>
                         </div>
                     </div>
                 </div>
@@ -707,7 +707,7 @@
         <div class="cta-inner">
             <h2 class="cta-title wh">まずは相談から。<br>対面でもオンラインでも。</h2>
             <p class="cta-sub">初診料1,500円。マンジャロ2.5mg<br>
-            3ヶ月セットなら月14,850円から。<br><br>
+            3ヶ月セットなら月12,696円から。<br><br>
 
             どの薬が合うかわからなくても大丈夫。<br>
             医師が一緒に考えます。</p>

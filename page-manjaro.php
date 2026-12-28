@@ -8,8 +8,8 @@
         </div>
         <div class="point">
             <p class="main-text">マンジャロ（チルゼパチド）2.5mg<br>
-            6ヶ月セットなら月10,500円（税込）。<br>
-            女性院長が心身両面からサポート＋初診料1,500円。</p>
+            6ヶ月セットなら月12,006円〜（税込）。<br>
+            医師が心身両面からサポート＋初診料1,500円。</p>
             <div class="flex">
                 <div class="circle">
                     <p>初回は対面で<br>注射指導</p>
@@ -207,7 +207,7 @@
                         <tbody>
                             <tr>
                                 <td class="td-label">2.5mg<br>月額</td>
-                                <td class="td-femuse-val text-sm">10,500円〜</td>
+                                <td class="td-femuse-val text-sm">12,006円〜</td>
                                 <td class="td-market-val">22,000〜30,000円</td>
                             </tr>
                             <tr>
@@ -279,7 +279,7 @@
                     <div class="exp-card">
                         <div class="exp-card-inner">
                             <h3>コストを抑えたいなら</h3>
-                            <p>3ヶ月セットで月11,200円</p>
+                            <p>3ヶ月セットで月12,696円</p>
                         </div>
                     </div>
                     <div class="exp-icon">
@@ -310,24 +310,24 @@
                     <tbody>
                         <tr>
                             <td>2.5mg</td>
-                            <td>12,600円</td>
-                            <td>11,900円</td>
-                            <td>11,200円</td>
-                            <td>10,500円</td>
+                            <td>13,800円</td>
+                            <td>13,110円</td>
+                            <td>12,696円</td>
+                            <td>12,006円</td>
                         </tr>
                         <tr>
                             <td>5.0mg</td>
-                            <td>21,000円</td>
-                            <td>20,300円</td>
-                            <td>19,600円</td>
-                            <td>18,900円</td>
+                            <td>25,800円</td>
+                            <td>24,510円</td>
+                            <td>23,736円</td>
+                            <td>22,446円</td>
                         </tr>
                         <tr>
                             <td>7.5mg</td>
-                            <td>29,400円</td>
-                            <td>28,700円</td>
-                            <td>28,000円</td>
-                            <td>27,300円</td>
+                            <td>35,800円</td>
+                            <td>34,010円</td>
+                            <td>32,936円</td>
+                            <td>31,146円</td>
                         </tr>
                     </tbody>
                 </table>
@@ -352,18 +352,18 @@
                         <tbody>
                             <tr>
                                 <td>来院/1ヶ月×2.5mg</td>
-                                <td>初診1,500円<br>+マンジャロ12,600円</td>
-                                <td>14,100円</td>
+                                <td>初診1,500円<br>+マンジャロ13,800円</td>
+                                <td>15,300円</td>
                             </tr>
                             <tr>
                                 <td>オンライン/1ヶ月×2.5mg</td>
-                                <td>初診0円＋<br>マンジャロ12,600円</td>
-                                <td>12,600円</td>
+                                <td>初診0円＋<br>マンジャロ13,800円</td>
+                                <td>13,800円</td>
                             </tr>
                             <tr>
                                 <td>オンライン/3ヶ月×2.5mg</td>
-                                <td>初診0円＋<br>11,200円/月</td>
-                                <td>33,600円</td>
+                                <td>初診0円＋<br>12,696円/月</td>
+                                <td>38,088円</td>
                             </tr>
                         </tbody>
                     </table>
@@ -749,7 +749,7 @@
         <div class="cta-inner">
             <h2 class="cta-title wh">まずは対面で、<br>一緒に始めましょう。</h2>
             <p class="cta-sub">初診料1,500円。マンジャロ2.5mg<br>
-                3ヶ月セットなら月11,200円から。<br><br>
+                3ヶ月セットなら月12,696円から。<br><br>
 
                 初回は来院で注射の打ち方を指導します。<br>
                 慣れたらオンラインに切り替えOK。</p>

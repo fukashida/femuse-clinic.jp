@@ -150,9 +150,9 @@
                             <tr><th>用量</th><th>1ヶ月分</th><th>2ヶ月分</th><th>3ヶ月分</th><th>6ヶ月分</th></tr>
                         </thead>
                         <tbody>
-                            <tr><td>2.5mg</td><td>12,600円<br>/月</td><td>11,900円<br>/月</td><td>11,200円<br>/月</td><td>10,500円<br>/月</td></tr>
-                            <tr><td>5.0mg</td><td>21,000円<br>/月</td><td>20,300円<br>/月</td><td>19,600円<br>/月</td><td>18,900円<br>/月</td></tr>
-                            <tr><td>7.5mg</td><td>29,400円<br>/月</td><td>28,700円<br>/月</td><td>28,000円<br>/月</td><td>27,300円<br>/月</td></tr>
+                            <tr><td>2.5mg</td><td>13,800円<br>/月</td><td>13,110円<br>/月</td><td>12,696円<br>/月</td><td>12,006円<br>/月</td></tr>
+                            <tr><td>5.0mg</td><td>25,800円<br>/月</td><td>24,510円<br>/月</td><td>23,736円<br>/月</td><td>22,446円<br>/月</td></tr>
+                            <tr><td>7.5mg</td><td>35,800円<br>/月</td><td>34,010円<br>/月</td><td>32,936円<br>/月</td><td>31,146円<br>/月</td></tr>
                         </tbody>
                     </table>
                 </div>
